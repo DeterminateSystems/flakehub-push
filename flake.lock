@@ -22,12 +22,12 @@
         "rust-analyzer-src": "rust-analyzer-src"
       },
       "locked": {
-        "lastModified": 1793537868,
-        "narHash": "sha256-a6WgeC/aUP43oXL+NFDNfBMl7tokr20mUalQRnKT9n8=",
-        "rev": "ba9210be006df88ed8c14562f97ad4b4ffb048a0",
-        "revCount": 2836,
+        "lastModified": 1796176042,
+        "narHash": "sha256-r5W1jkt5TBJxSLr99YIeXF35AyOLC39Mhkm4iZxDD6M=",
+        "rev": "4c6448693c6aa45850e98cb42a7e47e08b8bfd84",
+        "revCount": 2869,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/nix-community/fenix/0.1.2836%2Brev-ba9210be006df88ed8c14562f97ad4b4ffb048a0/01a1978f-20f4-7210-bfb6-ef10d1b20f1d/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/nix-community/fenix/0.1.2869%2Brev-4c6448693c6aa45850e98cb42a7e47e08b8bfd84/01a23532-56b2-72c0-a7bf-eb03331c788c/source.tar.gz"
       },
       "original": {
         "type": "tarball",
@@ -36,12 +36,12 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1794537146,
-        "narHash": "sha256-Wpz/7x/YWnDIBu7yj6ixe8j6fIMsidd9Y+o1PqPF3iM=",
-        "rev": "d5cc6833999746cffdfe0598f7bc801a57b887a9",
-        "revCount": 1119549,
+        "lastModified": 1796541329,
+        "narHash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
+        "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+        "revCount": 1137158,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/NixOS/nixpkgs/0.1.1119549%2Brev-d5cc6833999746cffdfe0598f7bc801a57b887a9/01a1de0c-832c-7c20-8d39-1fe64a0165e2/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/NixOS/nixpkgs/0.1.1137158%2Brev-f13cc2263db2091fb4650f8029eb334455cbde33/01a25959-bb69-7be1-8381-5e025fe0ab28/source.tar.gz"
       },
       "original": {
         "type": "tarball",
@@ -58,11 +58,11 @@
     "rust-analyzer-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1793356632,
-        "narHash": "sha256-sDRn+SFPNzi5QTa7o8iB2+6TQ6ZBhZ34dLO5I1hVYd4=",
+        "lastModified": 1796169377,
+        "narHash": "sha256-wygZSkluXT7d5Nl5jb1o/ExivPVQ04kJvUnBIgEr7ak=",
         "owner": "rust-lang",
         "repo": "rust-analyzer",
-        "rev": "9e0d1ec24eb81de12160ecfa7f31c89735bda951",
+        "rev": "9e0a0845515f823aeacd03f4b632cdf9a4a3538e",
         "type": "github"
       },
       "original": {
