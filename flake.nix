@@ -163,5 +163,8 @@
           };
         }
       );
+
+      # The old name of ociImages, for anything that still uses it.
+      dockerImages = inputs.self.ociImages;
     };
 }
