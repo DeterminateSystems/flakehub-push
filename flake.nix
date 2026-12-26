@@ -147,7 +147,7 @@
 
       formatter = forAllSystems ({ pkgs, ... }: pkgs.nixfmt);
 
-      dockerImages = forDockerSystems (
+      ociImages = forDockerSystems (
         { system, pkgs, ... }:
         {
           default = pkgs.dockerTools.buildLayeredImage {
